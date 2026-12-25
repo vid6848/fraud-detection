@@ -57,6 +57,8 @@ Measured on a held-out test period that comes after the training data: 42,721 tr
 | Cost saved, at $5 per analyst review | **$3,556** of $6,169 | $1,112 to $7,204 |
 | Scoring time, p50 / p99 on a laptop | **6.6 ms / 8.0 ms** | |
 
+I reran the modelling as a [public Kaggle notebook](https://www.kaggle.com/code/vidhi017/credit-card-fraud-time-split-costs-and-calibration). It caught the same 39 of 52 frauds with 9 false alarms, and PR-AUC came out at **0.755** (95% interval 0.64 to 0.86). The likely cause of the small gap is different library versions. The table above describes the original run in this repo.
+
 The intervals are wide because the test period has only 52 frauds. Accuracy is left out on purpose: a model that never flags anything would score over 99.8%.
 
 <details>
