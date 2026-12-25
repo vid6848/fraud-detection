@@ -29,7 +29,7 @@ If you already ran the project locally against a Supabase project, reuse it and 
 
 ### 1.1 Create the project and the schema
 
-Follow the README's [Database → Set up your own project](../README.md#set-up-your-own-project) steps 1–5:
+Follow the technical reference's [Database → Set up your own project](reference.md#set-up-your-own-project) steps 1–5:
 
 1. Create a project at [supabase.com](https://supabase.com).
 2. Apply the three migrations in `supabase/migrations/` in filename order (SQL editor, or `supabase db push`).

@@ -1,6 +1,6 @@
 # web/ — analyst dashboard
 
-React 19 + TypeScript + Vite + Tailwind CSS v4 + React Router, with Recharts for the live latency chart. Full description, page list and how to run it next to the API and the simulator: [README → Dashboard](../README.md#dashboard).
+React 19 + TypeScript + Vite + Tailwind CSS v4 + React Router, with Recharts for the live latency chart. Full description, page list and how to run it next to the API and the simulator: [Technical reference → Dashboard](../docs/reference.md#dashboard).
 
 ```bash
 npm install

@@ -15,7 +15,7 @@ DEFAULT_MODEL_PATH = "ml/artifacts/model.joblib"
 DEFAULT_METADATA_PATH = "ml/artifacts/metadata.json"
 
 # LOW < MEDIUM_THRESHOLD <= MEDIUM < high threshold (from metadata.json) <= HIGH.
-# 0.05 chosen on the validation set: 18 of 42,722 rows, 4 of them fraud (see README "API").
+# 0.05 chosen on the validation set: 18 of 42,722 rows, 4 of them fraud (see docs/reference.md "API").
 DEFAULT_MEDIUM_THRESHOLD = 0.05
 DEFAULT_MAX_BATCH_SIZE = 1000
 DEFAULT_STORAGE_TIMEOUT_S = 5.0

@@ -1,6 +1,6 @@
 # supabase/
 
-Database schema for the Supabase project, as plain SQL. See the README's [Database](../README.md#database) section for the diagram, the RLS summary and setup steps.
+Database schema for the Supabase project, as plain SQL. See the technical reference's [Database](../docs/reference.md#database) section for the diagram, the RLS summary and setup steps.
 
 ## migrations/ (apply in filename order)
 
